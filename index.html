@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#166534">
+
+    <title>Kisan Voice Saathi</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="brand">
+            <div class="brand-icon">🌱</div>
+            <div>
+                <h1>Kisan Voice Saathi</h1>
+                <p>Your AI Farming Companion</p>
+            </div>
+        </div>
+
+        <span class="status">
+            <span class="status-dot"></span>
+            Assistant Ready
+        </span>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h2>Vanakkam, Farmer! 👋</h2>
+            <p>
+                Ask your farming questions in your own language.
+                Your farming companion is here to help.
+            </p>
+        </section>
+
+        <section class="language-card">
+            <label for="language">Choose your language</label>
+
+            <select id="language">
+                <option value="ta-IN">தமிழ் (Tamil)</option>
+                <option value="hi-IN">हिन्दी (Hindi)</option>
+                <option value="te-IN">తెలుగు (Telugu)</option>
+                <option value="en-IN">English</option>
+            </select>
+        </section>
+
+        <section class="assistant-card">
+
+            <h2>🎙️ Talk to Kisan Voice Saathi</h2>
+
+            <p class="instruction">
+                Tap the microphone and ask your farming question.
+            </p>
+
+            <button id="micButton" class="mic-button"
+                    aria-label="Start voice input">
+                🎤
+            </button>
+
+            <p id="micStatus" class="mic-status">
+                Tap to start speaking
+            </p>
+
+            <div class="input-area">
+                <label for="question">Or type your question</label>
+
+                <textarea
+                    id="question"
+                    placeholder="Example: Why are my rice leaves turning yellow?"
+                    rows="3"></textarea>
+
+                <button id="askButton" class="primary-button">
+                    Ask Kisan Saathi →
+                </button>
+            </div>
+
+        </section>
+
+        <section class="answer-card">
+
+            <div class="answer-heading">
+                <h2>🌾 Your Farming Assistant</h2>
+
+                <button id="speakButton" class="speak-button">
+                    🔊 Listen
+                </button>
+            </div>
+
+            <div id="answer" class="answer-content" aria-live="polite">
+                Your farming answers will appear here.
+            </div>
+
+        </section>
+
+        <section class="features">
+
+            <h2>How can I help you?</h2>
+
+            <div class="feature-grid">
+
+                <button class="feature" data-question="How can I identify common crop diseases?">
+                    <span>🍃</span>
+                    <strong>Crop Diseases</strong>
+                </button>
+
+                <button class="feature" data-question="How should I manage irrigation for my crops?">
+                    <span>💧</span>
+                    <strong>Irrigation</strong>
+                </button>
+
+                <button class="feature" data-question="How can I manage pests in my crops?">
+                    <span>🐛</span>
+                    <strong>Pest Control</strong>
+                </button>
+
+                <button class="feature" data-question="How can I improve soil health?">
+                    <span>🌱</span>
+                    <strong>Soil Health</strong>
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="weather-card">
+            <h2>🌤️ Weather Information</h2>
+
+            <p id="weatherInfo">
+                Live weather information is not configured yet.
+            </p>
+        </section>
+
+        <section class="history-card">
+            <h2>🕘 Recent Questions</h2>
+            <ul id="history">
+                <li>Your recent questions will appear here.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Kisan Voice Saathi</p>
+        <p>Technology for smarter farming 🌱</p>
+        <p class="disclaimer">
+            AI suggestions are preliminary guidance.
+            Verify important farming decisions with agricultural experts.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
